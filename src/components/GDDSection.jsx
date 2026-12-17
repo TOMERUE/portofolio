@@ -51,13 +51,13 @@ export const GDDSection = ({ lang, onOpenFeaturedGDD }) => {
               </div>
               <h3 className="mt-3 font-serif text-2xl sm:text-3xl leading-tight">
                 {lang === 'id'
-                  ? 'Dokumentasi lengkap: Brutal Kitchen & B4B1 Ngepet'
-                  : 'Complete specs: Brutal Kitchen & B4B1 Ngepet'}
+                  ? 'Dokumentasi lengkap: Mainan vs Monster & B4B1 Ngepet'
+                  : 'Complete specs: Mainan vs Monster & B4B1 Ngepet'}
               </h3>
               <p className="mt-3 text-sm leading-relaxed text-paper/70">
                 {lang === 'id'
-                  ? 'Pelajari bagaimana survival 20 wave, sistem 6 senjata, sinergi item, serta mekanika stealth LOS dan ekonomi koin dirancang secara mendalam.'
-                  : 'Explore how 20-wave survival pacing, six-weapon systems, item synergies, and stealth LOS mechanics are documented in detail.'}
+                  ? 'Pelajari bagaimana core loop, balancing, sistem progresi, dan mekanika gameplay dirancang secara mendalam dan terstruktur.'
+                  : 'Explore how core loops, balancing, progression systems, and gameplay mechanics are documented in clear detail.'}
               </p>
             </div>
 
@@ -66,7 +66,7 @@ export const GDDSection = ({ lang, onOpenFeaturedGDD }) => {
                 onClick={() => onOpenFeaturedGDD(projects[1])}
                 className="inline-flex items-center justify-center gap-2 bg-accent px-4 py-3 text-[12px] font-medium text-paper hover:bg-accent-deep transition-colors"
               >
-                {lang === 'id' ? 'GDD Brutal Kitchen' : 'Brutal Kitchen GDD'}
+                {lang === 'id' ? 'GDD Mainan vs Monster' : 'Mainan vs Monster GDD'}
                 <ArrowUpRight className="w-3.5 h-3.5" />
               </button>
               <button

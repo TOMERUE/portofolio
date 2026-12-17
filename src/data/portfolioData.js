@@ -46,7 +46,7 @@
         id: "Game stealth-heist isometrik single-screen terinspirasi legenda pesugihan Babi Ngepet (ala Hotline Miami / Stardew Valley versi maling malam). Pemain jadi warga kampung yang terlilit utang rentenir, menyusup jadi babi untuk mengumpulkan koin Rp 250.000 sambil menghindari patroli warga dan Line-of-Sight senter Hansip.",
         en: "A single-screen isometric top-down stealth-heist game inspired by Indonesian pesugihan folklore. Play as a debt-ridden villager turning into a mythical boar at midnight to loot coins (Rp 250,000/coin) while evading neighborhood patrols and flashlight Line-of-Sight before dawn."
       },
-      tags: ["Unity", "C#", "Isometric Top-Down", "GDD Complete", "LOS Detection", "Stealth AI", "Endless Arcade"],
+      tags: ["C#", "Isometric Top-Down", "GDD Complete", "LOS Detection", "Stealth AI", "Endless Arcade"],
       bannerSvg: "babi_ngepet",
       features: [
         {
@@ -94,63 +94,61 @@
       }
     },
     {
-      id: "brutal-kitchen-survival",
-      title: "Brutal Kitchen Survival",
-      genre: "2D Top-Down Roguelike / Action Arena Survival / Bullet Hell",
-      status: "GDD 31-Halaman Lengkap",
-      theme: "Dystopian Culinary Horror & Build Synergy",
+      id: "mainan-vs-monster",
+      title: "Mainan vs Monster",
+      genre: "2D Action / Arena Survival / Strategy",
+      status: "Konsep & Prototype",
+      theme: "Toys vs Monsters",
       themeColor: "#f59e0b",
       accentBg: "from-orange-950/40 via-amber-950/30 to-black/80",
       shortDesc: {
-        id: "Game 2D top-down roguelike action-arena survival (Brotato meets The Binding of Isaac) karya Feri Yusgiantoro. Bertahan hidup 20 Wave di dapur distopia restoran El Cauldron sebagai Chef Ramsgate melawan mutasi monster dapur, meracik sinergi 6 senjata sekaligus, dan menghadapi Head Chef Abomination.",
-        en: "A 2D top-down roguelike action-arena survival game (Brotato meets The Binding of Isaac) by Feri Yusgiantoro. Survive 20 intense waves in the dystopian kitchen of El Cauldron as Chef Ramsgate, wielding up to 6 kitchen weapons simultaneously and defeating Head Chef Abomination."
+        id: "Game action arena survival 2D karya Feri Yusgiantoro. Pemain mengendalikan mainan-mainan yang hidup untuk bertahan dari gelombang serangan monster, mengumpulkan upgrade, dan menyusun strategi bertahan hidup hingga wave terakhir.",
+        en: "A 2D action arena survival game by Feri Yusgiantoro. Players control living toys to withstand waves of monsters, collect upgrades, and build survival strategies to reach the final wave."
       },
-      tags: ["Unity 2D", "Pixel Art", "GDD Complete", "Roguelike", "Brotato-like", "Item Synergy", "Bullet Hell"],
-      bannerSvg: "brutal_kitchen",
+      tags: ["2D", "Action", "Survival", "Wave-based", "Strategy", "GDD"],
+      bannerSvg: "mainan_vs_monster",
       features: [
         {
-          titleId: "Chef Ramsgate & Skill Furious Flurry",
-          titleEn: "Chef Ramsgate & Furious Flurry Rage",
-          descId: "Kepala koki pemarah (HP 80, Speed Sedang, Luck -10%). Active Skill: Rage Mode 6 detik (Damage x2.5, Attack Speed x2.0, Aura Burn pasif).",
-          descEn: "Furious veteran chef (HP 80, Normal Speed, Luck -10%). Active Skill: 6s Rage Mode (Damage x2.5, Attack Speed x2.0, Passive Burn Aura)."
+          titleId: "Pertarungan Mainan vs Monster",
+          titleEn: "Toys vs Monsters Combat",
+          descId: "Kendalikan karakter mainan dengan kemampuan unik untuk menghadapi berbagai tipe monster di arena.",
+          descEn: "Control toy characters with unique abilities to fight different monster types in the arena."
         },
         {
-          titleId: "Sistem 6 Senjata & Combine Tier",
-          titleEn: "6-Weapon Arsenal & Auto-Combine Tier",
-          descId: "Pegang 6 senjata sekaligus (Pisau, Spatula, Talenan, Wajan). Beli 2 senjata identik di Pantry Shop otomatis bergabung (combine) ke tier lebih tinggi.",
-          descEn: "Hold up to 6 kitchen weapons (Cleaver, Spatula, Cutting Board, Wok). Buying identical weapons in Pantry Shop auto-combines them into higher tiers."
+          titleId: "Wave Survival & Upgrade",
+          titleEn: "Wave Survival & Upgrades",
+          descId: "Bertahan melewati gelombang musuh yang makin sulit sambil mengumpulkan upgrade untuk memperkuat build.",
+          descEn: "Survive increasingly difficult enemy waves while collecting upgrades to strengthen your build."
         },
         {
-          titleId: "Sinergi Item Liar (Gas Cabe, Telur, Indomie)",
-          titleEn: "Wild Item Synergies (Gas Cabe, Indomie, Garlic)",
-          descId: "Kombinasi item ekstrem: Telur (Cracked Shield), Indomie (Regen HP), Tabung Gas + Cabai = Tabung Gas Cabai (Inferno Burst 110 dmg + ledakan api).",
-          descEn: "Broken synergy combos: Egg (Cracked Shield), Indomie (Comfort Regen), Gas Tank + Chili = Chili Gas Tank (Inferno Burst 110 dmg + flame zone)."
+          titleId: "Strategi & Sinergi Build",
+          titleEn: "Strategy & Build Synergy",
+          descId: "Pilih kombinasi skill/item yang saling melengkapi untuk menciptakan strategi bertahan hidup yang efektif.",
+          descEn: "Combine skills and items that complement each other to create effective survival strategies."
         }
       ],
       gddDetails: {
         highConcept: {
-          id: "Roguelike action-arena 2D top-down (Brotato x The Binding of Isaac). Bertahan di dapur distopia El Cauldron dari sisa makanan membusuk, genangan minyak, dan monster culinary abomination.",
-          en: "2D top-down roguelike action-arena survival (Brotato x The Binding of Isaac). Survive the El Cauldron kitchen horrors fueled by years of kitchen wrath and food waste."
+          id: "Game arena survival 2D bertema mainan melawan monster. Fokus pada gameplay cepat, keputusan build, dan tekanan gelombang musuh yang terus meningkat.",
+          en: "A 2D arena survival game themed around toys fighting monsters. Focused on fast gameplay, build decisions, and escalating enemy wave pressure."
         },
         coreLoop: {
-          id: "Pilih Karakter & Senjata -> Gelombang 60 Detik (Auto-Attack, Dodging No-Dash) -> Ambil Penny & XP -> Level Up Upgrade -> Pantry Shop (Belanja & Sinergi) -> Elite Boss (Sous Chef Golem & Fridge Tyrant) -> Wave 20 Final Boss Head Chef Abomination -> The Last Recipe 5-Sec Skill Check -> Chef Credits & Meta-Unlock",
-          en: "Select Chef & Starter Weapon -> 60s Wave (Auto-Attack, No-Dash Dodging) -> Collect Penny & XP -> Level Up -> Pantry Shop (Shop & Synergies) -> Elite Bosses -> Wave 20 Final Boss -> The Last Recipe 5s Skill Check -> Chef Credits Meta-Progression"
+          id: "Pilih Mainan -> Hadapi Wave Monster -> Kumpulkan Resource/XP -> Pilih Upgrade -> Bertahan ke Wave Berikutnya -> Boss/Challenge -> Skor Akhir",
+          en: "Pick a Toy -> Fight Monster Waves -> Collect Resources/XP -> Choose Upgrades -> Survive Next Wave -> Boss/Challenge -> Final Score"
         },
-        targetAudience: "Penggemar roguelike arena survival bertempo cepat, penikmat sinergi item liar, dan pemain kompetitif (PC / Steam).",
+        targetAudience: "Pemain casual hingga midcore yang suka game survival wave-based dengan aksi cepat (PC / Mobile).",
         keySystems: [
-          { name: "Monster Roster & Death Rattles", detail: "Cockroach Runner (Lendir slow -35%), Grease Blob (Minyak licin), Sous Chef Golem (HP 600 bara api), Fridge Tyrant (HP 850 Frost Burst), Scavenger Ant (Loot scatter), Head Chef Abomination (HP 3000 Phase 2 Bullet Hell)." },
-          { name: "Dynamic Environmental Hazards", detail: "Wave 1-5 Dapur Normal -> Wave 6-10 Lantai Berminyak (Speed +20% licin) -> Wave 11-15 Meja Bergerak & Kompor Panas -> Wave 16-20 Dapur Terbakar & Wet Zone." },
-          { name: "Fair Meta-progression & Mercy Mechanics", detail: "Chef Credits (CC) murni membuka variasi gaya bermain tanpa pay-to-win; Mercy System memberikan 1 Rare Item gratis jika gagal 3x di wave sama; Rookie Mode membawa 10% sisa Penny." }
+          { name: "Wave & Enemy Scaling", detail: "Jumlah, kecepatan, dan variasi monster meningkat tiap wave untuk menjaga tantangan tetap progresif." },
+          { name: "Upgrade & Build System", detail: "Pemain memilih upgrade saat progres berjalan untuk membentuk gaya bermain yang berbeda." },
+          { name: "Karakter Mainan Unik", detail: "Setiap mainan memiliki peran/kemampuan berbeda untuk mendorong eksperimen strategi." }
         ],
         documentSections: [
-          "1. Game Overview & Story El Cauldron (Feri Yusgiantoro - 202310370311101)",
-          "2. Karakter Chef Ramsgate & Active Skill Furious Flurry",
-          "3. Sistem Senjata (6 Slot, Auto-Attack, Upgrade Combine Tier)",
-          "4. Katalog Item & Sinergi (Telur, Cabai, Indomie, Bawang Putih, Tabung Gas Cabai)",
-          "5. Roster 7 Musuh & Death Rattle Hazards Lingkungan",
-          "6. Level Design 20 Wave & Boss Fight Phase (The Last Recipe 5s)",
-          "7. Sistem Ekonomi Dual-Drop (Penny/XP) & Pantry Shop Reroll",
-          "8. Mercy Mechanics & Chef Credits (CC) Meta-Progression"
+          "1. Game Overview & Core Fantasy",
+          "2. Karakter Mainan & Kemampuan",
+          "3. Roster Monster & Perilaku AI",
+          "4. Sistem Wave & Progression",
+          "5. Upgrade / Item & Balancing",
+          "6. UI, Feedback, dan Game Feel"
         ]
       }
     },
@@ -163,10 +161,10 @@
       themeColor: "#10b981",
       accentBg: "from-emerald-950/40 via-teal-950/30 to-black/80",
       shortDesc: {
-        id: "Game action casual defense top-down 2D di Unity karya Feri Yusgiantoro. Semangkuk mie ayam panas baru saja dihidangkan, tapi kawanan hama (Lalat, Semut, Kecoa, Ulat, Tawon, Cicak) datang menyerang! Pemain memegang sumpit (Jepit, Pukul, Charge Sweep) untuk menjaga 100 HP Cleanliness mie ayam sampai habis dimakan.",
-        en: "A top-down 2D action casual defense game built in Unity by Feri Yusgiantoro. Guard a freshly served steaming bowl of Indonesian Mie Ayam from aggressive pest waves (Flies, Ants, Roaches, Caterpillars, Wasps, and Lizards) using tactile chopstick controls (Pinch, Smack, Charge Sweep) to protect 100 HP Cleanliness."
+        id: "Game action casual defense top-down 2D karya Feri Yusgiantoro. Semangkuk mie ayam panas baru saja dihidangkan, tapi kawanan hama (Lalat, Semut, Kecoa, Ulat, Tawon, Cicak) datang menyerang! Pemain memegang sumpit (Jepit, Pukul, Charge Sweep) untuk menjaga 100 HP Cleanliness mie ayam sampai habis dimakan.",
+        en: "A top-down 2D action casual defense game by Feri Yusgiantoro. Guard a freshly served steaming bowl of Indonesian Mie Ayam from aggressive pest waves (Flies, Ants, Roaches, Caterpillars, Wasps, and Lizards) using tactile chopstick controls (Pinch, Smack, Charge Sweep) to protect 100 HP Cleanliness."
       },
-      tags: ["Unity 2D", "Top-Down 2D", "Casual Defense", "Food Heritage", "Adaptive Difficulty", "GDD Complete", "Mobile & PC"],
+      tags: ["2D", "Top-Down 2D", "Casual Defense", "Food Heritage", "Adaptive Difficulty", "GDD Complete", "Mobile & PC"],
       bannerSvg: "sumpit_guardian",
       features: [
         {
@@ -213,7 +211,7 @@
           "7. Sistem Skor & Multiplier Combo",
           "8. Visual & Audio Design (Gamelan Pop & Responsive SFX)",
           "9. Progression & Unlockable Skins (Sumpit Naga, Emas, Merah)",
-          "10. Arsitektur Kode Unity (GameManager, ChopsticksController, FoodManager)"
+          "10. Arsitektur Kode (GameManager, ChopsticksController, FoodManager)"
         ]
       }
     }
@@ -224,7 +222,7 @@
       categoryTitleId: "Game Design & Dokumentasi (GDD)",
       categoryTitleEn: "Game Design & GDD Documentation",
       items: [
-        { name: "Game Design Documents (GDD)", level: 95, descId: "Penyusunan dokumen desain menyeluruh dari core pillar, mechanics, ekonomi, hingga UI wireframe (seperti GDD 31-halaman Brutal Kitchen).", descEn: "Comprehensive design docs from core pillars, mechanics, economy, to UI wireframes (as demonstrated in the 31-page Brutal Kitchen GDD)." },
+        { name: "Game Design Documents (GDD)", level: 95, descId: "Penyusunan dokumen desain menyeluruh dari core pillar, mechanics, ekonomi, hingga UI wireframe (seperti GDD 31-halaman Mainan vs Monster).", descEn: "Comprehensive design docs from core pillars, mechanics, economy, to UI wireframes (as demonstrated in the 31-page Mainan vs Monster GDD)." },
         { name: "Core Loop & Mechanics Balancing", level: 90, descId: "Merancang loop permainan adiktif dan tabel balancing parameter damage, weapon combining, dan survival pacing.", descEn: "Designing engaging game loops, weapon combining tables, and survival difficulty balancing." },
         { name: "Level Design & Flow", level: 85, descId: "Penyusunan layout ruang isometrik, 2D hazard grids, dan pacing tantangan wave bertahap.", descEn: "Isometric spatial layouts, 2D hazard grids, and structured wave pacing curves." },
         { name: "Narrative & Worldbuilding", level: 90, descId: "Membangun latar cerita, tone, dan identitas dunia game yang konsisten dan mudah dipahami pemain.", descEn: "Building cohesive story premises, tone, and world identity that players can quickly connect with." }
@@ -292,12 +290,12 @@
     quoteEn: "\"A great game is not only beautiful to look at, but also satisfying to play and memorable to experience.\"",
     paragraphsId: [
       "Perjalanan saya di dunia game development berawal dari ketertarikan pada interaktivitas dan bagaimana sebuah sistem bisa menciptakan pengalaman yang bermakna bagi pemain. Sebagai mahasiswa Game Design, saya senang mengeksplorasi ide-ide baru dan menerjemahkannya menjadi mekanika yang jelas, terukur, dan menyenangkan.",
-      "Fokus saya berada pada perpaduan dua pilar penting: Game Design & Dokumentasi (GDD) yang presisi dan terstruktur (seperti GDD 31-halaman Brutal Kitchen Survival dan B4B1 Ngepet), serta implementasi teknis dalam pengembangan game. Saya terbiasa memecah konsep abstrak menjadi game loop yang solid, merancang perilaku AI, dan menyusun sistem yang siap dieksekusi.",
+      "Fokus saya berada pada perpaduan dua pilar penting: Game Design & Dokumentasi (GDD) yang presisi dan terstruktur (seperti GDD 31-halaman Mainan vs Monster dan B4B1 Ngepet), serta implementasi teknis dalam pengembangan game. Saya terbiasa memecah konsep abstrak menjadi game loop yang solid, merancang perilaku AI, dan menyusun sistem yang siap dieksekusi.",
       "Bagi saya, game yang baik dibangun dari game feel yang renyah, aturan main yang elegan, dan pengalaman bermain yang berkesan."
     ],
     paragraphsEn: [
       "My journey in game development started from a fascination with interactivity and how systems can create meaningful player experiences. As a Game Design student, I enjoy exploring new ideas and translating them into clear, measurable, and enjoyable mechanics.",
-      "My core strengths bridge two key areas: structured Game Design Documentation (GDD) with clear balancing (such as the 31-page Brutal Kitchen Survival and B4B1 Ngepet GDDs), and hands-on technical implementation. I enjoy turning abstract concepts into solid game loops, designing AI behavior, and building systems that are ready to execute.",
+      "My core strengths bridge two key areas: structured Game Design Documentation (GDD) with clear balancing (such as the 31-page Mainan vs Monster and B4B1 Ngepet GDDs), and hands-on technical implementation. I enjoy turning abstract concepts into solid game loops, designing AI behavior, and building systems that are ready to execute.",
       "To me, a good game is built on punchy game feel, elegant rules, and a memorable player experience."
     ]
   }

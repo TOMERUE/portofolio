@@ -18,7 +18,7 @@ export const Projects = ({ lang, onSelectProject }) => {
   const filteredProjects = projects.filter((p) => {
     if (selectedFilter === 'all') return true;
     if (selectedFilter === 'stealth') return p.id === 'b4b1-ngepet';
-    if (selectedFilter === 'roguelike') return p.id === 'brutal-kitchen-survival';
+    if (selectedFilter === 'roguelike') return p.id === 'mainan-vs-monster';
     if (selectedFilter === 'casual') return p.id === 'sumpit-guardian';
     return true;
   });

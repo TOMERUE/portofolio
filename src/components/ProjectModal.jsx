@@ -161,7 +161,7 @@ export const ProjectModal = ({ project, lang, onClose, onSelectOtherProject, all
 
         <div className="p-4 sm:p-5 border-t border-rule bg-paper-deep/60 flex flex-wrap items-center justify-between gap-3">
           <div className="text-xs text-ink-muted">
-            {lang === 'id' ? 'Tertarik diskusi GDD atau kolaborasi Unity?' : 'Interested in GDD review or Unity collaboration?'}
+            {lang === 'id' ? 'Tertarik diskusi GDD atau kolaborasi game?' : 'Interested in GDD review or game collaboration?'}
           </div>
           <div className="flex items-center gap-4">
             <a
