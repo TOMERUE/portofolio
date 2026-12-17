@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+﻿import React, { useState, useEffect } from 'react';
 import { Menu, X, ArrowUpRight } from 'lucide-react';
 
 export const Navbar = ({ lang, setLang }) => {
@@ -35,7 +35,7 @@ export const Navbar = ({ lang, setLang }) => {
           <span className="leading-tight">
             <span className="block font-serif text-lg text-ink">Feri Yusgiantoro</span>
             <span className="block font-mono text-[10px] uppercase tracking-[0.16em] text-ink-muted">
-              Game Design &amp; Unity
+              Game Design &amp; Development
             </span>
           </span>
         </a>

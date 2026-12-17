@@ -1,12 +1,12 @@
-import React, { useState } from 'react';
+﻿import React, { useState } from 'react';
 import {
   Gamepad2,
   Code2,
-  Palette,
   Layout,
   FileText,
   GitBranch,
-  Headphones
+  Headphones,
+  GitFork
 } from 'lucide-react';
 import { portfolioData } from '../data/portfolioData';
 
@@ -16,25 +16,19 @@ export const Skills = ({ lang }) => {
 
   const tabOptions = [
     { id: 'design', labelId: 'Game Design & GDD', labelEn: 'Game Design & GDD' },
-    { id: 'code', labelId: 'Unity & C#', labelEn: 'Unity & C#' },
-    { id: 'art', labelId: 'Art & Asset', labelEn: 'Art & Assets' }
+    { id: 'code', labelId: 'Pemrograman Game', labelEn: 'Game Programming' }
   ];
 
-  const currentSkillGroup =
-    activeTab === 'design'
-      ? skills.gameDesign
-      : activeTab === 'code'
-      ? skills.engineCode
-      : skills.artPipeline;
+  const currentSkillGroup = activeTab === 'design' ? skills.gameDesign : skills.engineCode;
 
   const toolIconsMap = {
     Gamepad2,
     Code2,
-    Palette,
     Layout,
     FileText,
     GitBranch,
-    Headphones
+    Headphones,
+    GitFork
   };
 
   return (
@@ -46,20 +40,20 @@ export const Skills = ({ lang }) => {
           <h2 className="mt-5 font-serif text-3xl sm:text-4xl lg:text-[2.75rem] leading-tight text-ink">
             {lang === 'id' ? (
               <>
-                Keahlian teknis &{' '}
-                <em className="italic text-accent">design pipeline.</em>
+                Keahlian desain &{' '}
+                <em className="italic text-accent">pengembangan game.</em>
               </>
             ) : (
               <>
-                Technical craft &{' '}
-                <em className="italic text-accent">design pipeline.</em>
+                Design &{' '}
+                <em className="italic text-accent">game development</em> skills.
               </>
             )}
           </h2>
           <p className="mt-4 text-[15px] leading-relaxed text-ink-soft">
             {lang === 'id'
-              ? 'Menghubungkan logika sistem dan keindahan visual untuk menciptakan pengalaman game yang utuh.'
-              : 'Bridging system logic and visual craft to build cohesive game experiences.'}
+              ? 'Menggabungkan perancangan sistem, dokumentasi, dan implementasi teknis untuk membangun pengalaman game yang utuh.'
+              : 'Combining systems design, documentation, and technical implementation to build cohesive game experiences.'}
           </p>
         </div>
 
@@ -107,11 +101,11 @@ export const Skills = ({ lang }) => {
               {lang === 'id' ? 'Perangkat & perangkat lunak' : 'Tools & software'}
             </h3>
             <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-ink-muted">
-              {lang === 'id' ? 'Siklus produksi harian' : 'Daily production workflow'}
+              {lang === 'id' ? 'Alur kerja harian' : 'Daily workflow'}
             </span>
           </div>
 
-          <div className="grid grid-cols-2 sm:grid-cols-4">
+          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6">
             {skills.tools.map((tool, idx) => {
               const IconComponent = toolIconsMap[tool.icon] || Gamepad2;
               return (

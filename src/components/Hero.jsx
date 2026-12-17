@@ -1,4 +1,4 @@
-import React from 'react';
+﻿import React from 'react';
 import { ArrowRight, ArrowUpRight, ArrowDown } from 'lucide-react';
 import { portfolioData } from '../data/portfolioData';
 
@@ -16,13 +16,13 @@ export const Hero = ({ lang, onOpenProject }) => {
             <h1 className="mt-6 font-serif text-[2.6rem] leading-[1.05] sm:text-6xl lg:text-[4.25rem] text-ink">
               {lang === 'id' ? (
                 <>
-                  Game yang tumbuh dari{' '}
-                  <em className="italic text-accent">cerita Nusantara.</em>
+                  Merancang game yang{' '}
+                  <em className="italic text-accent">seru dimainkan.</em>
                 </>
               ) : (
                 <>
-                  Games that grow from{' '}
-                  <em className="italic text-accent">Indonesian stories.</em>
+                  Designing games that are{' '}
+                  <em className="italic text-accent">fun to play.</em>
                 </>
               )}
             </h1>
@@ -110,7 +110,7 @@ export const Hero = ({ lang, onOpenProject }) => {
         </div>
 
         <div className="mt-20 pt-6 border-t border-rule flex items-center justify-between font-mono text-[10px] uppercase tracking-[0.16em] text-ink-muted">
-          <span className="hidden sm:inline">Unity · C# · Game Design Document · Pixel Art</span>
+          <span className="hidden sm:inline">Game Design · C# · GDD · Prototyping</span>
           <a href="#about" className="inline-flex items-center gap-2 hover:text-accent transition-colors">
             {lang === 'id' ? 'Kenali saya' : 'About me'}
             <ArrowDown className="w-3.5 h-3.5" />

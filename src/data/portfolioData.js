@@ -1,16 +1,16 @@
-export const portfolioData = {
+﻿export const portfolioData = {
   profile: {
     name: "Feri Yusgiantoro",
     studentId: "202310370311101",
     role: "Game Developer & Game Design Student",
-    subRole: "Unity Engine Specialist • GDD Architect • 2D/Pixel Content Creator",
+    subRole: "Game Developer — GDD Architect — 2D Content Creator",
     tagline: {
-      id: "Membawa Budaya, Cerita Rakyat & Street Food Nusantara ke Dunia Game.",
-      en: "Bringing Indonesian Folklore, Heritage & Street Food Culture to Life through Video Games."
+      id: "Membangun pengalaman game yang imersif, terstruktur, dan berkesan.",
+      en: "Building immersive, structured, and memorable game experiences."
     },
     bio: {
-      id: "Halo! Saya Feri Yusgiantoro, mahasiswa Game Design & Developer yang berfokus mengembangkan pengalaman game imersif berbasis Unity Engine. Saya memiliki passion mendalam untuk mengemas mitologi, legenda urban nusantara, dan kehangatan street food Indonesia menjadi mekanika game yang segar, engaging, dan berkarakter kuat. Saya aktif dalam menyusun Game Design Document (GDD) terstruktur dari konsep dasar hingga balancing, sekaligus merancang visual & asset game.",
-      en: "Hello! I am Feri Yusgiantoro, a Game Design student and Developer focused on building immersive game experiences in the Unity Engine. I have a deep passion for translating Indonesian urban legends, local folklore, and iconic street food vibes into fresh, engaging, and memorable gameplay mechanics. I specialize in crafting comprehensive Game Design Documents (GDD) as well as 2D/Pixel game asset creation."
+      id: "Halo! Saya Feri Yusgiantoro, mahasiswa Game Design & Developer yang berfokus mengembangkan pengalaman game imersif. Saya memiliki passion mendalam dalam merancang mekanika game yang segar, engaging, dan berkarakter kuat. Saya aktif dalam menyusun Game Design Document (GDD) terstruktur dari konsep dasar hingga balancing, sekaligus merancang visual & asset game.",
+      en: "Hello! I am Feri Yusgiantoro, a Game Design student and Developer focused on building immersive game experiences. I have a deep passion for crafting fresh, engaging, and memorable gameplay mechanics. I specialize in creating comprehensive Game Design Documents (GDD) from core concept to balancing, as well as designing game visuals and assets."
     },
     status: {
       id: "Tersedia untuk Magang / Kolaborasi Proyek Game Indie",
@@ -27,9 +27,9 @@ export const portfolioData = {
     },
     stats: [
       { id: "3+", labelId: "Proyek & GDD Lengkap", labelEn: "Featured GDDs & Games" },
-      { id: "Unity", labelId: "Core Game Engine (C#)", labelEn: "Core Engine (C#)" },
-      { id: "100%", labelId: "Passion Budaya Nusantara", labelEn: "Indonesian Cultural Focus" },
-      { id: "2D/Pixel", labelId: "Asset & Content Pipeline", labelEn: "Asset & Art Pipeline" }
+      { id: "C#", labelId: "Pemrograman Game", labelEn: "Game Programming" },
+      { id: "GDD", labelId: "Dokumentasi Terstruktur", labelEn: "Structured Documentation" },
+      { id: "2D", labelId: "Desain & Prototyping", labelEn: "Design & Prototyping" }
     ]
   },
 
@@ -74,8 +74,8 @@ export const portfolioData = {
           en: "Single-screen isometric top-down stealth heist. A debt-strapped villager undertakes nightly shape-shifting boar rituals to loot neighbors before sunrise."
         },
         coreLoop: {
-          id: "[Isometric: Jalan-jalan, nyolong koin, ngendap-ngendap] ➔ Masuk Vision Cone Warga? ➔ Ya: Kabur / Sembunyi di Semak ➔ Gagal Lolos: RIGUL (Game Over) ➔ Berhasil: Akumulasi Koin & Rekor Skor",
-          en: "[Isometric: Sneak, loot coins, dodge guards] ➔ Entered Vision Cone? ➔ Yes: Flee / Hide in Bushes ➔ Caught: RIGUL (Game Over) ➔ Escaped: Accumulate Coin High Score"
+          id: "[Isometric: Jalan-jalan, nyolong koin, ngendap-ngendap] -> Masuk Vision Cone Warga? -> Ya: Kabur / Sembunyi di Semak -> Gagal Lolos: RIGUL (Game Over) -> Berhasil: Akumulasi Koin & Rekor Skor",
+          en: "[Isometric: Sneak, loot coins, dodge guards] -> Entered Vision Cone? -> Yes: Flee / Hide in Bushes -> Caught: RIGUL (Game Over) -> Escaped: Accumulate Coin High Score"
         },
         targetAudience: "Penggemar game stealth arcade, komedi lokal, dan visual retro isometric (PC / Web / Mobile).",
         keySystems: [
@@ -133,13 +133,13 @@ export const portfolioData = {
           en: "2D top-down roguelike action-arena survival (Brotato x The Binding of Isaac). Survive the El Cauldron kitchen horrors fueled by years of kitchen wrath and food waste."
         },
         coreLoop: {
-          id: "Pilih Karakter & Senjata ➔ Gelombang 60 Detik (Auto-Attack, Dodging No-Dash) ➔ Ambil Penny & XP ➔ Level Up Upgrade ➔ Pantry Shop (Belanja & Sinergi) ➔ Elite Boss (Sous Chef Golem & Fridge Tyrant) ➔ Wave 20 Final Boss Head Chef Abomination ➔ The Last Recipe 5-Sec Skill Check ➔ Chef Credits & Meta-Unlock",
-          en: "Select Chef & Starter Weapon ➔ 60s Wave (Auto-Attack, No-Dash Dodging) ➔ Collect Penny & XP ➔ Level Up ➔ Pantry Shop (Shop & Synergies) ➔ Elite Bosses ➔ Wave 20 Final Boss ➔ The Last Recipe 5s Skill Check ➔ Chef Credits Meta-Progression"
+          id: "Pilih Karakter & Senjata -> Gelombang 60 Detik (Auto-Attack, Dodging No-Dash) -> Ambil Penny & XP -> Level Up Upgrade -> Pantry Shop (Belanja & Sinergi) -> Elite Boss (Sous Chef Golem & Fridge Tyrant) -> Wave 20 Final Boss Head Chef Abomination -> The Last Recipe 5-Sec Skill Check -> Chef Credits & Meta-Unlock",
+          en: "Select Chef & Starter Weapon -> 60s Wave (Auto-Attack, No-Dash Dodging) -> Collect Penny & XP -> Level Up -> Pantry Shop (Shop & Synergies) -> Elite Bosses -> Wave 20 Final Boss -> The Last Recipe 5s Skill Check -> Chef Credits Meta-Progression"
         },
         targetAudience: "Penggemar roguelike arena survival bertempo cepat, penikmat sinergi item liar, dan pemain kompetitif (PC / Steam).",
         keySystems: [
           { name: "Monster Roster & Death Rattles", detail: "Cockroach Runner (Lendir slow -35%), Grease Blob (Minyak licin), Sous Chef Golem (HP 600 bara api), Fridge Tyrant (HP 850 Frost Burst), Scavenger Ant (Loot scatter), Head Chef Abomination (HP 3000 Phase 2 Bullet Hell)." },
-          { name: "Dynamic Environmental Hazards", detail: "Wave 1-5 Dapur Normal ➔ Wave 6-10 Lantai Berminyak (Speed +20% licin) ➔ Wave 11-15 Meja Bergerak & Kompor Panas ➔ Wave 16-20 Dapur Terbakar & Wet Zone." },
+          { name: "Dynamic Environmental Hazards", detail: "Wave 1-5 Dapur Normal -> Wave 6-10 Lantai Berminyak (Speed +20% licin) -> Wave 11-15 Meja Bergerak & Kompor Panas -> Wave 16-20 Dapur Terbakar & Wet Zone." },
           { name: "Fair Meta-progression & Mercy Mechanics", detail: "Chef Credits (CC) murni membuka variasi gaya bermain tanpa pay-to-win; Mercy System memberikan 1 Rare Item gratis jika gagal 3x di wave sama; Rookie Mode membawa 10% sisa Penny." }
         ],
         documentSections: [
@@ -194,8 +194,8 @@ export const portfolioData = {
           en: "An Indonesian culinary-themed action casual defense game offering tactile reflex satisfaction as players pinch and smack pesky bugs off a delicious steaming bowl of noodles."
         },
         coreLoop: {
-          id: "START Pilih Tingkat ➔ Wave Dimulai (Hama Berdatangan) ➔ Usir Hama dengan Sumpit (Jepit / Pukul / Charge) ➔ Wave Selesai Evaluasi Performa ➔ DifficultyManager Tentukan Tier Dinamis ➔ Wave Berikutnya / Game Over (Cleanliness = 0) ➔ Skor Akhir & Unlockable Skins",
-          en: "START ➔ Wave Begins (Pests Swarm) ➔ Defend Food with Chopsticks (Pinch / Smack / Charge) ➔ Wave Clear & Performance Evaluation ➔ DifficultyManager Dynamic Tier ➔ Next Wave / Game Over ➔ Final High Score & Unlockable Skins"
+          id: "START Pilih Tingkat -> Wave Dimulai (Hama Berdatangan) -> Usir Hama dengan Sumpit (Jepit / Pukul / Charge) -> Wave Selesai Evaluasi Performa -> DifficultyManager Tentukan Tier Dinamis -> Wave Berikutnya / Game Over (Cleanliness = 0) -> Skor Akhir & Unlockable Skins",
+          en: "START -> Wave Begins (Pests Swarm) -> Defend Food with Chopsticks (Pinch / Smack / Charge) -> Wave Clear & Performance Evaluation -> DifficultyManager Dynamic Tier -> Next Wave / Game Over -> Final High Score & Unlockable Skins"
         },
         targetAudience: "Semua usia, casual mobile & PC gamers, pecinta kuliner street food Indonesia (durasi sesi 5-15 menit).",
         keySystems: [
@@ -227,33 +227,21 @@ export const portfolioData = {
         { name: "Game Design Documents (GDD)", level: 95, descId: "Penyusunan dokumen desain menyeluruh dari core pillar, mechanics, ekonomi, hingga UI wireframe (seperti GDD 31-halaman Brutal Kitchen).", descEn: "Comprehensive design docs from core pillars, mechanics, economy, to UI wireframes (as demonstrated in the 31-page Brutal Kitchen GDD)." },
         { name: "Core Loop & Mechanics Balancing", level: 90, descId: "Merancang loop permainan adiktif dan tabel balancing parameter damage, weapon combining, dan survival pacing.", descEn: "Designing engaging game loops, weapon combining tables, and survival difficulty balancing." },
         { name: "Level Design & Flow", level: 85, descId: "Penyusunan layout ruang isometrik, 2D hazard grids, dan pacing tantangan wave bertahap.", descEn: "Isometric spatial layouts, 2D hazard grids, and structured wave pacing curves." },
-        { name: "Cultural Narrative Integration", level: 95, descId: "Mengadaptasi folklore pesugihan, mitologi lokal, dan budaya kuliner ke dalam narasi game modern.", descEn: "Infusing local folklore, street food culture, and authentic urban myth into modern video game narratives." }
+        { name: "Narrative & Worldbuilding", level: 90, descId: "Membangun latar cerita, tone, dan identitas dunia game yang konsisten dan mudah dipahami pemain.", descEn: "Building cohesive story premises, tone, and world identity that players can quickly connect with." }
       ]
     },
     engineCode: {
-      categoryTitleId: "Engine & Pemrograman Game",
-      categoryTitleEn: "Game Engine & Programming",
+      categoryTitleId: "Pemrograman Game",
+      categoryTitleEn: "Game Programming",
       items: [
-        { name: "Unity Engine (2D / Isometric / 3D)", level: 90, descId: "Pengembangan game logic, tilemap isometric, physics 2D, particle systems, dan UI toolkit.", descEn: "Game logic architecture, isometric tilemaps, 2D physics, particles, and UI toolkit." },
         { name: "C# Scripting for Games", level: 85, descId: "OOP, ScriptableObjects untuk modular data item/senjata, State Machines untuk AI musuh & boss.", descEn: "OOP, ScriptableObjects for modular item/weapon data, and State Machines for enemy AI & bosses." },
+        { name: "Gameplay Systems Implementation", level: 88, descId: "Implementasi mekanika inti, sistem progresi, UI flow, dan feedback gameplay yang responsif.", descEn: "Implementing core mechanics, progression systems, UI flow, and responsive gameplay feedback." },
         { name: "Game AI & Line-of-Sight (LOS)", level: 85, descId: "Implementasi deteksi Spotlight/Pointlight LOS, A* Pathfinding, dan patrol behavior state trees.", descEn: "Spotlight/Pointlight LOS detection, A* Pathfinding implementation, and patrol state trees." },
         { name: "Game Audio & SFX Integration", level: 80, descId: "Implementasi ambient soundscape, audio mixer, trigger peristiwa suara dinamis.", descEn: "Dynamic audio mixers, event-triggered sound effects, and atmospheric soundscapes." }
       ]
     },
-    artPipeline: {
-      categoryTitleId: "Art & Asset Creation Pipeline",
-      categoryTitleEn: "Art & Content Creation Pipeline",
-      items: [
-        { name: "Pixel Art & Sprite Animation (Aseprite)", level: 85, descId: "Pembuatan karakter chef, monster sprite sheets, tile sheet environment, dan animasi frame-by-frame.", descEn: "Chef character sprites, monster sprite sheets, environment tilesets, and frame-by-frame animation." },
-        { name: "2D Game Art & Illustration", level: 85, descId: "Desain konsep visual, splash art, icon item, dan ornamen bergaya Nusantara.", descEn: "Visual concept art, splash illustrations, item icons, and cultural motifs." },
-        { name: "Game UI / UX Wireframing", level: 90, descId: "Perancangan tata letak antarmuka HUD, menu inventory, dan visual feedback yang jelas.", descEn: "HUD layouts, inventory menus, readable typography, and tactile UI feedback." },
-        { name: "3D Low-Poly Basics (Blender)", level: 75, descId: "Dasar pemodelan low-poly untuk aset props isometrik, cute cube character, dan blocking level.", descEn: "Low-poly modeling basics for isometric props, cute cube characters, and whiteboxing levels." }
-      ]
-    },
     tools: [
-      { name: "Unity", icon: "Gamepad2", category: "Engine" },
       { name: "C#", icon: "Code2", category: "Language" },
-      { name: "Aseprite", icon: "Palette", category: "Pixel Art" },
       { name: "Figma", icon: "Layout", category: "UI/UX" },
       { name: "Miro", icon: "GitFork", category: "Brainstorming" },
       { name: "Notion GDD", icon: "FileText", category: "Documentation" },
@@ -272,7 +260,7 @@ export const portfolioData = {
         number: "01",
         titleId: "High Concept & Story Premise",
         titleEn: "High Concept & Story Premise",
-        descId: "Menentukan USP (Unique Selling Proposition), latar belakang cerita (utang rentenir / dapur El Cauldron), dan pilar emosi utama pemain.",
+        descId: "Menentukan USP (Unique Selling Proposition), latar belakang cerita, dan pilar emosi utama pemain.",
         descEn: "Defining the USP, narrative backstory, and the core emotional anchor for the player."
       },
       {
@@ -300,17 +288,17 @@ export const portfolioData = {
   },
 
   aboutStory: {
-    quoteId: "“Game adalah kanvas interaktif paling kuat untuk melestarikan dan memperkenalkan kekayaan budaya lokal ke generasi masa kini dan panggung global.”",
-    quoteEn: "“Video games are the most powerful interactive canvas to preserve and project rich local heritage onto the modern global stage.”",
+    quoteId: "\"Game yang hebat bukan hanya terlihat indah, tetapi juga terasa menyenangkan dimainkan dan meninggalkan kesan.\"",
+    quoteEn: "\"A great game is not only beautiful to look at, but also satisfying to play and memorable to experience.\"",
     paragraphsId: [
-      "Perjalanan saya di dunia game development berakar dari ketertarikan mendalam pada interaktivitas dan penceritaan budaya. Sebagai mahasiswa Game Design, saya melihat bahwa Indonesia memiliki lautan inspirasi yang belum terjamah di ranah game internasional — mulai dari mistisisme mitologi daerah, kehangatan kehidupan gerobak street food, hingga dinamika sosial urban yang penuh warna.",
-      "Spesialisasi saya berada pada perpaduan dua pilar penting: Game Design & Dokumentasi (GDD) yang presisi dan terstruktur (seperti GDD 31-halaman Brutal Kitchen Survival dan B4B1 Ngepet), serta Implementasi Teknis di Unity Engine. Saya senang memecah konsep abstrak menjadi mekanika konkret yang terukur, merancang state machine AI, dan mengemasnya dengan visual pixel art atau 2D art yang menawan.",
-      "Bagi saya, game yang hebat bukan hanya yang memiliki visual indah, tetapi game yang memiliki 'game feel' renyah, aturan main yang elegan, dan jiwa cerita yang berkesan di benak pemain."
+      "Perjalanan saya di dunia game development berawal dari ketertarikan pada interaktivitas dan bagaimana sebuah sistem bisa menciptakan pengalaman yang bermakna bagi pemain. Sebagai mahasiswa Game Design, saya senang mengeksplorasi ide-ide baru dan menerjemahkannya menjadi mekanika yang jelas, terukur, dan menyenangkan.",
+      "Fokus saya berada pada perpaduan dua pilar penting: Game Design & Dokumentasi (GDD) yang presisi dan terstruktur (seperti GDD 31-halaman Brutal Kitchen Survival dan B4B1 Ngepet), serta implementasi teknis dalam pengembangan game. Saya terbiasa memecah konsep abstrak menjadi game loop yang solid, merancang perilaku AI, dan menyusun sistem yang siap dieksekusi.",
+      "Bagi saya, game yang baik dibangun dari game feel yang renyah, aturan main yang elegan, dan pengalaman bermain yang berkesan."
     ],
     paragraphsEn: [
-      "My journey in game development stems from a profound fascination with interactive storytelling and cultural worldbuilding. As a Game Design student, I believe Indonesia holds an untapped treasure trove of inspiration — from mystical urban legends and folklore to the energetic warmth of street food carts and vibrant community dynamics.",
-      "My core strengths bridge two vital domains: structured Game Design Documentation (GDD) with clear systemic balancing (such as the 31-page Brutal Kitchen Survival and B4B1 Ngepet GDDs), and Hands-on Unity Engine Implementation. I love transforming abstract concepts into mathematically sound game loops, designing responsive enemy AI, and crafting complementary 2D/Pixel Art assets.",
-      "To me, a great game goes beyond pretty visuals — it thrives on punchy game feel, elegant rule design, and an unforgettable cultural soul that resonates with players worldwide."
+      "My journey in game development started from a fascination with interactivity and how systems can create meaningful player experiences. As a Game Design student, I enjoy exploring new ideas and translating them into clear, measurable, and enjoyable mechanics.",
+      "My core strengths bridge two key areas: structured Game Design Documentation (GDD) with clear balancing (such as the 31-page Brutal Kitchen Survival and B4B1 Ngepet GDDs), and hands-on technical implementation. I enjoy turning abstract concepts into solid game loops, designing AI behavior, and building systems that are ready to execute.",
+      "To me, a good game is built on punchy game feel, elegant rules, and a memorable player experience."
     ]
   }
 };

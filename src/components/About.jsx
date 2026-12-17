@@ -1,4 +1,4 @@
-import React from 'react';
+﻿import React from 'react';
 import { portfolioData } from '../data/portfolioData';
 
 export const About = ({ lang }) => {
@@ -6,22 +6,22 @@ export const About = ({ lang }) => {
 
   const corePillars = [
     {
-      titleId: "Nusantara Cultural Worldbuilding",
-      titleEn: "Nusantara Cultural Worldbuilding",
-      descId: "Menggali mitologi, cerita rakyat pedesaan, dan atmosfer kuliner kaki lima untuk ditransformasikan menjadi pilar emosi dan gameplay yang unik.",
-      descEn: "Exploring local mythologies, folklore, and street food atmospheres to craft distinct emotional anchors and gameplay hooks."
+      titleId: "Game Design & Systems Thinking",
+      titleEn: "Game Design & Systems Thinking",
+      descId: "Merancang mekanika, loop, dan sistem yang saling terhubung agar gameplay terasa jelas, adiktif, dan seimbang.",
+      descEn: "Designing mechanics, loops, and interconnected systems that make gameplay clear, engaging, and balanced."
     },
     {
-      titleId: "Sistem Dokumentasi GDD Terstruktur",
+      titleId: "Dokumentasi GDD Terstruktur",
       titleEn: "Structured GDD Architecture",
       descId: "Menulis dokumen desain yang komprehensif, modular, dan siap digunakan programmer (core loop, state AI, economy, UI/UX).",
       descEn: "Formulating comprehensive, modular, and dev-ready design documents (core loops, AI states, economy, UI/UX)."
     },
     {
-      titleId: "Implementasi Unity & Asset Pipeline",
-      titleEn: "Unity Execution & Asset Creation",
-      descId: "Menguasai scripting C#, tilemap isometrik, physics 2D, particle FX, serta kreasi aset visual pixel art (Aseprite) dan ilustrasi.",
-      descEn: "Proficient in C# scripting, isometric tilemaps, 2D physics, particles, and 2D/pixel art asset pipelines (Aseprite)."
+      titleId: "Implementasi Teknis & Prototyping",
+      titleEn: "Technical Implementation & Prototyping",
+      descId: "Menerjemahkan desain menjadi prototype yang bisa dimainkan melalui scripting C#, sistem gameplay, dan iterasi cepat.",
+      descEn: "Translating designs into playable prototypes through C# scripting, gameplay systems, and fast iteration."
     }
   ];
 
@@ -34,20 +34,20 @@ export const About = ({ lang }) => {
           <h2 className="mt-5 font-serif text-3xl sm:text-4xl lg:text-[2.75rem] leading-tight text-ink">
             {lang === 'id' ? (
               <>
-                Merajut warisan Nusantara ke dalam{' '}
-                <em className="italic text-accent">mekanika game.</em>
+                Menerjemahkan ide menjadi{' '}
+                <em className="italic text-accent">pengalaman bermain.</em>
               </>
             ) : (
               <>
-                Weaving Indonesian heritage into{' '}
-                <em className="italic text-accent">game mechanics.</em>
+                Turning ideas into{' '}
+                <em className="italic text-accent">playable experiences.</em>
               </>
             )}
           </h2>
           <p className="mt-4 text-[15px] leading-relaxed text-ink-soft">
             {lang === 'id'
               ? 'Visi, latar belakang, dan pendekatan saya dalam merancang pengalaman game yang bermakna.'
-              : 'My vision, background, and approach to crafting resonant game experiences.'}
+              : 'My vision, background, and approach to crafting meaningful game experiences.'}
           </p>
         </div>
 
@@ -83,8 +83,8 @@ export const About = ({ lang }) => {
                 </div>
                 <p className="mt-2 text-sm text-ink-soft">
                   {lang === 'id'
-                    ? 'C# scripting, tilemap isometrik, pixel art, dan implementasi di Unity.'
-                    : 'C# scripting, isometric tilemaps, pixel art, and Unity implementation.'}
+                    ? 'C# scripting, sistem gameplay, prototyping, dan iterasi fitur.'
+                    : 'C# scripting, gameplay systems, prototyping, and feature iteration.'}
                 </p>
               </div>
             </div>

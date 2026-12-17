@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+﻿import React, { useState } from 'react';
 import { ArrowRight, ArrowUpRight } from 'lucide-react';
 import { portfolioData } from '../data/portfolioData';
 import { GameArtIllustration } from './GameArtIllustrations';
@@ -10,16 +10,16 @@ export const Projects = ({ lang, onSelectProject }) => {
 
   const filterOptions = [
     { id: 'all', labelId: 'Semua (3)', labelEn: 'All (3)' },
-    { id: 'folklore', labelId: 'Folklore & Mistis', labelEn: 'Folklore & Myths' },
-    { id: 'roguelike', labelId: 'Roguelike & Horror', labelEn: 'Roguelike & Horror' },
-    { id: 'streetfood', labelId: 'Street Food & Kasual', labelEn: 'Street Food & Casual' }
+    { id: 'stealth', labelId: 'Stealth & Arcade', labelEn: 'Stealth & Arcade' },
+    { id: 'roguelike', labelId: 'Roguelike & Survival', labelEn: 'Roguelike & Survival' },
+    { id: 'casual', labelId: 'Casual Defense', labelEn: 'Casual Defense' }
   ];
 
   const filteredProjects = projects.filter((p) => {
     if (selectedFilter === 'all') return true;
-    if (selectedFilter === 'folklore') return p.id === 'b4b1-ngepet';
+    if (selectedFilter === 'stealth') return p.id === 'b4b1-ngepet';
     if (selectedFilter === 'roguelike') return p.id === 'brutal-kitchen-survival';
-    if (selectedFilter === 'streetfood') return p.id === 'sumpit-guardian';
+    if (selectedFilter === 'casual') return p.id === 'sumpit-guardian';
     return true;
   });
 
@@ -45,8 +45,8 @@ export const Projects = ({ lang, onSelectProject }) => {
             </h2>
             <p className="mt-4 text-[15px] leading-relaxed text-ink-soft">
               {lang === 'id'
-                ? 'Tiga konsep game Unity yang memadukan budaya lokal, sistem mekanika mendalam, dan dokumentasi GDD terstruktur.'
-                : 'Three Unity game concepts blending local culture, deep mechanical systems, and structured GDD documentation.'}
+                ? 'Tiga konsep game yang menonjolkan sistem mekanika, perancangan level, dan dokumentasi GDD yang terstruktur.'
+                : 'Three game concepts highlighting mechanics systems, level design, and structured GDD documentation.'}
             </p>
           </div>
 

@@ -153,3 +153,35 @@ select.field-line {
 .animate-fadeUp {
   animation: fadeUp 1s ease-out forwards;
 }
+
+/* Print / PDF output */
+@page {
+  size: A4;
+  margin: 14mm 12mm;
+}
+
+@media print {
+  html,
+  body {
+    background: #f3eee4 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  header {
+    display: none !important;
+  }
+
+  #home {
+    padding-top: 0.5rem !important;
+  }
+
+  section {
+    break-inside: auto;
+    page-break-inside: auto;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+}

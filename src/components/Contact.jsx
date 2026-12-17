@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+﻿import React, { useState } from 'react';
 import { ArrowUpRight, Copy, Check } from 'lucide-react';
 import { portfolioData } from '../data/portfolioData';
 
@@ -52,8 +52,8 @@ export const Contact = ({ lang }) => {
           </h2>
           <p className="mt-4 text-[15px] leading-relaxed text-ink-soft">
             {lang === 'id'
-              ? 'Terbuka untuk magang Game Design, peran Unity Developer, penulisan GDD, maupun kolaborasi proyek game indie.'
-              : 'Open for Game Design internships, Unity developer roles, GDD consultancy, and indie game collaborations.'}
+              ? 'Terbuka untuk magang Game Design, peran Game Developer, penulisan GDD, maupun kolaborasi proyek game indie.'
+              : 'Open for Game Design internships, Game Developer roles, GDD consultancy, and indie game collaborations.'}
           </p>
         </div>
 

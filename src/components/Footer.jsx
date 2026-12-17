@@ -1,4 +1,4 @@
-import React from 'react';
+﻿import React from 'react';
 import { ArrowUp } from 'lucide-react';
 import { portfolioData } from '../data/portfolioData';
 
@@ -48,8 +48,8 @@ export const Footer = ({ lang }) => {
           </span>
           <span>
             {lang === 'id'
-              ? 'Dirancang & dibangun sendiri — Unity, GDD, Nusantara.'
-              : 'Designed & built by hand — Unity, GDD, Nusantara.'}
+              ? 'Dirancang & dibangun sendiri — Game Design & GDD.'
+              : 'Designed & built by hand — Game Design & GDD.'}
           </span>
         </div>
       </div>
