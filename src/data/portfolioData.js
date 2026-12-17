@@ -96,59 +96,59 @@
     {
       id: "mainan-vs-monster",
       title: "Mainan vs Monster",
-      genre: "2D Action / Arena Survival / Strategy",
+      genre: "2D Tower Defense / Strategy",
       status: "Konsep & Prototype",
-      theme: "Toys vs Monsters",
+      theme: "Toys vs Monsters Tower Defense",
       themeColor: "#f59e0b",
       accentBg: "from-orange-950/40 via-amber-950/30 to-black/80",
       shortDesc: {
-        id: "Game action arena survival 2D karya Feri Yusgiantoro. Pemain mengendalikan mainan-mainan yang hidup untuk bertahan dari gelombang serangan monster, mengumpulkan upgrade, dan menyusun strategi bertahan hidup hingga wave terakhir.",
-        en: "A 2D action arena survival game by Feri Yusgiantoro. Players control living toys to withstand waves of monsters, collect upgrades, and build survival strategies to reach the final wave."
+        id: "Game tower defense 2D bergaya Plants vs Zombies karya Feri Yusgiantoro. Pemain menempatkan mainan di jalur pertahanan untuk menahan gelombang monster, mengelola resource, dan menyusun strategi kombinasi unit.",
+        en: "A 2D tower defense game in the style of Plants vs Zombies by Feri Yusgiantoro. Players place toy units on lanes to stop monster waves, manage resources, and build smart unit combinations."
       },
-      tags: ["2D", "Action", "Survival", "Wave-based", "Strategy", "GDD"],
+      tags: ["2D", "Tower Defense", "Strategy", "Lane Defense", "Wave-based", "GDD"],
       bannerSvg: "mainan_vs_monster",
       features: [
         {
-          titleId: "Pertarungan Mainan vs Monster",
-          titleEn: "Toys vs Monsters Combat",
-          descId: "Kendalikan karakter mainan dengan kemampuan unik untuk menghadapi berbagai tipe monster di arena.",
-          descEn: "Control toy characters with unique abilities to fight different monster types in the arena."
+          titleId: "Pertahanan Jalur (Lane Defense)",
+          titleEn: "Lane-Based Defense",
+          descId: "Tempatkan mainan di grid/jalur untuk menghentikan monster sebelum menembus pertahanan.",
+          descEn: "Place toy units on lanes/grid tiles to stop monsters before they break through your defense."
         },
         {
-          titleId: "Wave Survival & Upgrade",
-          titleEn: "Wave Survival & Upgrades",
-          descId: "Bertahan melewati gelombang musuh yang makin sulit sambil mengumpulkan upgrade untuk memperkuat build.",
-          descEn: "Survive increasingly difficult enemy waves while collecting upgrades to strengthen your build."
+          titleId: "Manajemen Resource & Deploy Unit",
+          titleEn: "Resource Management & Unit Deployment",
+          descId: "Kumpulkan resource secara berkala lalu pilih unit mainan yang tepat untuk setiap situasi.",
+          descEn: "Collect resources over time and deploy the right toy units for each situation."
         },
         {
-          titleId: "Strategi & Sinergi Build",
-          titleEn: "Strategy & Build Synergy",
-          descId: "Pilih kombinasi skill/item yang saling melengkapi untuk menciptakan strategi bertahan hidup yang efektif.",
-          descEn: "Combine skills and items that complement each other to create effective survival strategies."
+          titleId: "Kombinasi Unit & Counter Monster",
+          titleEn: "Unit Synergy & Monster Counters",
+          descId: "Setiap mainan punya peran berbeda (damage, slow, tank, support) untuk menghadapi tipe monster tertentu.",
+          descEn: "Each toy has a distinct role (damage, slow, tank, support) to counter different monster types."
         }
       ],
       gddDetails: {
         highConcept: {
-          id: "Game arena survival 2D bertema mainan melawan monster. Fokus pada gameplay cepat, keputusan build, dan tekanan gelombang musuh yang terus meningkat.",
-          en: "A 2D arena survival game themed around toys fighting monsters. Focused on fast gameplay, build decisions, and escalating enemy wave pressure."
+          id: "Tower defense 2D bertema mainan melawan monster dengan gameplay lane-based seperti Plants vs Zombies. Fokus pada penempatan unit, timing, dan strategi counter musuh.",
+          en: "A 2D toys-vs-monsters tower defense with lane-based gameplay inspired by Plants vs Zombies. Focused on unit placement, timing, and enemy-counter strategy."
         },
         coreLoop: {
-          id: "Pilih Mainan -> Hadapi Wave Monster -> Kumpulkan Resource/XP -> Pilih Upgrade -> Bertahan ke Wave Berikutnya -> Boss/Challenge -> Skor Akhir",
-          en: "Pick a Toy -> Fight Monster Waves -> Collect Resources/XP -> Choose Upgrades -> Survive Next Wave -> Boss/Challenge -> Final Score"
+          id: "Pilih Unit Mainan -> Kumpulkan Resource -> Tempatkan di Jalur -> Tahan Wave Monster -> Dapat Reward/Upgrade -> Wave Berikutnya -> Boss Wave",
+          en: "Select Toy Units -> Gather Resources -> Place on Lanes -> Defend Against Monster Waves -> Earn Rewards/Upgrades -> Next Wave -> Boss Wave"
         },
-        targetAudience: "Pemain casual hingga midcore yang suka game survival wave-based dengan aksi cepat (PC / Mobile).",
+        targetAudience: "Pemain casual-strategy yang menyukai tower defense lane-based seperti Plants vs Zombies (PC / Mobile).",
         keySystems: [
-          { name: "Wave & Enemy Scaling", detail: "Jumlah, kecepatan, dan variasi monster meningkat tiap wave untuk menjaga tantangan tetap progresif." },
-          { name: "Upgrade & Build System", detail: "Pemain memilih upgrade saat progres berjalan untuk membentuk gaya bermain yang berbeda." },
-          { name: "Karakter Mainan Unik", detail: "Setiap mainan memiliki peran/kemampuan berbeda untuk mendorong eksperimen strategi." }
+          { name: "Lane & Grid Placement", detail: "Sistem penempatan unit berbasis petak/jalur yang menentukan jangkauan serang dan strategi pertahanan." },
+          { name: "Resource Economy", detail: "Resource dihasilkan seiring waktu/aksi tertentu untuk menyeimbangkan ritme deploy dan keputusan pemain." },
+          { name: "Unit Roles & Monster Counters", detail: "Tipe mainan dan monster saling counter (armor, cepat, terbang, swarm) untuk mendorong variasi strategi." }
         ],
         documentSections: [
           "1. Game Overview & Core Fantasy",
-          "2. Karakter Mainan & Kemampuan",
-          "3. Roster Monster & Perilaku AI",
-          "4. Sistem Wave & Progression",
-          "5. Upgrade / Item & Balancing",
-          "6. UI, Feedback, dan Game Feel"
+          "2. Unit Mainan (Role, Cost, Cooldown, Stats)",
+          "3. Roster Monster & Jalur Serangan",
+          "4. Sistem Resource & Economy",
+          "5. Wave Design & Difficulty Pacing",
+          "6. Level Layout, UI, dan Game Feel"
         ]
       }
     },

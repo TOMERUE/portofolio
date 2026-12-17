@@ -11,7 +11,7 @@ export const Projects = ({ lang, onSelectProject }) => {
   const filterOptions = [
     { id: 'all', labelId: 'Semua (3)', labelEn: 'All (3)' },
     { id: 'stealth', labelId: 'Stealth & Arcade', labelEn: 'Stealth & Arcade' },
-    { id: 'roguelike', labelId: 'Roguelike & Survival', labelEn: 'Roguelike & Survival' },
+    { id: 'roguelike', labelId: 'Tower Defense', labelEn: 'Tower Defense' },
     { id: 'casual', labelId: 'Casual Defense', labelEn: 'Casual Defense' }
   ];
 
@@ -141,3 +141,4 @@ export const Projects = ({ lang, onSelectProject }) => {
     </section>
   );
 };
+
