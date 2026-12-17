@@ -6,6 +6,7 @@ import { Projects } from './components/Projects';
 import { Skills } from './components/Skills';
 import { GDDSection } from './components/GDDSection';
 import { Contact } from './components/Contact';
+import { CV } from './components/CV';
 import { Footer } from './components/Footer';
 import { ProjectModal } from './components/ProjectModal';
 import { portfolioData } from './data/portfolioData';
@@ -61,6 +62,9 @@ export function App() {
         <Contact 
           lang={lang} 
         />
+
+        {/* CV Section */}
+        <CV lang={lang} />
       </main>
 
       {/* Footer */}

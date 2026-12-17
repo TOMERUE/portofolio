@@ -79,7 +79,7 @@ export const GameArtIllustration = ({ type, className = "w-full h-full" }) => {
     );
   }
 
-  if (type === 'brutal_kitchen') {
+  if (type === 'brutal_kitchen' || type === 'mainan_vs_monster') {
     return (
       <div className={`relative overflow-hidden flex items-center justify-center bg-gradient-to-br from-[#1c1204] via-[#241a08] to-[#0c0803] ${className}`}>
         {/* Pixel / Checker Kitchen Floor */}
@@ -150,7 +150,7 @@ export const GameArtIllustration = ({ type, className = "w-full h-full" }) => {
 
         <div className="absolute top-3 left-3 bg-black/60 border border-white/20 text-white/70 text-[10px] tracking-[0.08em] px-2 py-1 font-mono flex items-center gap-1.5">
           <span className="w-1.5 h-1.5 bg-amber-500"></span>
-          <span>SHIFT 04 • WAVE 12/20</span>
+          <span>{type === 'mainan_vs_monster' ? 'TOY DEFENSE • WAVE 12/20' : 'SHIFT 04 • WAVE 12/20'}</span>
         </div>
       </div>
     );
