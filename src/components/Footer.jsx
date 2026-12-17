@@ -31,6 +31,7 @@ export const Footer = ({ lang }) => {
             <a href="#skills" className="hover:text-accent transition-colors">{lang === 'id' ? 'Keahlian' : 'Skills'}</a>
             <a href="#gdd" className="hover:text-accent transition-colors">GDD</a>
             <a href="#contact" className="hover:text-accent transition-colors">{lang === 'id' ? 'Kontak' : 'Contact'}</a>
+            <a href="#cv" className="hover:text-accent transition-colors">CV</a>
           </div>
 
           <button

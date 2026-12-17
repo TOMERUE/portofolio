@@ -16,7 +16,8 @@ export const Navbar = ({ lang, setLang }) => {
     { href: '#projects', labelId: 'Proyek', labelEn: 'Projects' },
     { href: '#skills', labelId: 'Keahlian', labelEn: 'Skills' },
     { href: '#gdd', labelId: 'GDD', labelEn: 'GDD' },
-    { href: '#contact', labelId: 'Kontak', labelEn: 'Contact' }
+    { href: '#contact', labelId: 'Kontak', labelEn: 'Contact' },
+    { href: '#cv', labelId: 'CV', labelEn: 'CV' }
   ];
 
   return (

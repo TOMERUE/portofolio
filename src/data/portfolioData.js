@@ -241,10 +241,8 @@
     tools: [
       { name: "C#", icon: "Code2", category: "Language" },
       { name: "Figma", icon: "Layout", category: "UI/UX" },
-      { name: "Miro", icon: "GitFork", category: "Brainstorming" },
       { name: "Notion GDD", icon: "FileText", category: "Documentation" },
-      { name: "Git / GitHub", icon: "GitBranch", category: "Version Control" },
-      { name: "Audacity", icon: "Headphones", category: "Audio" }
+      { name: "Git / GitHub", icon: "GitBranch", category: "Version Control" }
     ]
   },
 
